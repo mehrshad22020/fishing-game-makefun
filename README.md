@@ -1,5 +1,7 @@
 # Lantern Cove — dusk pier fishing
 
+
+
 One dusk, one lantern-lit pier, every fish counts. Cast into the marked
 water as the sun sinks, read the nibbles, strike on the big dip, then reel
 against the tension meter while the fish surges. Every catch goes in the
@@ -59,3 +61,8 @@ is the game running for real, set up at a reachable moment of the dusk.
 ## License
 
 MIT — see `LICENSE`.
+[![make.fun](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+
+![rank](https://make.fun/badge/best-fishing-game-20261213-1200/mehrshad22020/fishing-game-makefun/rank.svg)
+
+![reward](https://make.fun/badge/best-fishing-game-20261213-1200/mehrshad22020/fishing-game-makefun/reward.svg)
